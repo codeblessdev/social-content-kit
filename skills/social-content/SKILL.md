@@ -53,6 +53,8 @@ The brand's copy (`voice`, `facts`) may be in a different language from the cont
 - **Voice-over**: yes or no? Female or male voice (the default for the chosen language, see `sck languages`) or a specific Kokoro voice; speed.
   If they want an **ElevenLabs** voice: generate the takes in their browser and download them through the API, see [references/elevenlabs.md](references/elevenlabs.md).
   Requires `sck setup voice` once.
+  If the voice is a **real recording** (someone talking to camera, phone footage): clean it with DeepFilterNet before
+  EQ and compression, see [references/recorded-voice.md](references/recorded-voice.md).
 - **Captions**: on by default when there's voice-over (most people watch without sound). Same language as the voice-over.
 - **Length**, **CTA** and any material of their own (logo, photos, music).
 
