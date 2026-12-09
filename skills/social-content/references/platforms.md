@@ -4,7 +4,7 @@
 |---|---|---|---|
 | instagram | `post`, `carousel` | 1080×1350 | carousels of 2 to 20 slides; the first one has to stop the scroll |
 | instagram | `square` | 1080×1080 | |
-| instagram | `reel`, `story` | 1080×1920 | reels of 15 to 60 s; safe area 220 px top and 420 px bottom |
+| instagram | `reel`, `story` | 1080×1920 | reels of 15 to 60 s; safe area 220 px top and 320 px bottom (username, post text and audio sit there; the like/comment buttons take ~140 px on the right) |
 | youtube | `short` | 1080×1920 | up to 60 s; the hook has to land in the first second |
 | youtube | `video` | 1920×1080 | tutorials; chapters in the description |
 | youtube | `thumbnail` | 1280×720 | big text, 5 words max |

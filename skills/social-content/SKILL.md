@@ -79,6 +79,8 @@ The brand's copy (`voice`, `facts`) may be in a different language from the cont
    generates the captions and writes the timing into the HTML. Run it again whenever the narration or the scenes change.
 4. `sck check <project> <piece>` and fix the errors.
 5. `sck snapshot <project> <piece>` and **look at the images**: cut-off text, captions covering something, empty scenes, contrast, wrong language.
+   Also check the layout uses the whole frame: captions low (not mid-frame), no big empty band above them, photos shown whole and not cropped
+   (see "Layout" in [references/video.md](references/video.md)).
 6. `sck render <project> --only <piece> --draft` to review, and without `--draft` once approved.
 
 ## 6. Delivery
