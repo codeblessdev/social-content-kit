@@ -10,10 +10,10 @@ export const FORMATS = {
 
 // Safe area (px top, bottom) covered by each app's UI in vertical formats.
 export const SAFE = {
-  instagram: { reel: [220, 420], story: [220, 300] },
+  instagram: { reel: [220, 320], story: [220, 300] },
   tiktok: { video: [180, 480] },
   youtube: { short: [200, 420] },
-  facebook: { reel: [220, 420], story: [220, 300] },
+  facebook: { reel: [220, 320], story: [220, 300] },
 };
 
 export function sizeFor(platform, piece) {
